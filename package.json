@@ -1,0 +1,22 @@
+{
+  "name": "seonova-guard-nextjs-demo",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "build": "next build --webpack",
+    "start": "next start --hostname 127.0.0.1",
+    "test": "npm run build && npm run test:seo",
+    "test:seo": "node scripts/run-regression-demo.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@seonova/seo-guard": "0.1.1"
+  }
+}
